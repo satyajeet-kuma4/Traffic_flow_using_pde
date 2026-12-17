@@ -1,0 +1,8 @@
+Reference: exact solution by the method of characteristics, grid 201 x 101
+V_MAX = 1.45 km/min, K_MAX = 119.0 veh/km, k(x,0) = 59.5 x
+
+solver                rel L2   max abs  rel L2 @T  max flow err  train s
+                              (veh/km)                (veh/min)
+------------------------------------------------------------------------
+PyTorch PINN        6.95e-03      1.92   1.62e-02         2.737       79
+TensorFlow PINN     6.00e-03      1.72   1.26e-02         2.451       74
